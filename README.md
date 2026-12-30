@@ -165,7 +165,7 @@ I'm focused on making **meaningful contributions rather than just collecting con
 <!-- GITHUB-METRICS:START -->
 | Metric | Value |
 |---|---:|
-| Public Repositories | 12 |
+| Public Repositories | 13 |
 | Followers | 4 |
 | Following | 4 |
 | Total Stars | 6 |
@@ -173,22 +173,23 @@ I'm focused on making **meaningful contributions rather than just collecting con
 <!-- GITHUB-METRICS:END -->
 
 <!-- REPOSITORIES:START -->
+- **[Campus-WasteWise](https://github.com/apoorv2202/Campus-WasteWise)** — Campus waste management prototype built with Python, Streamlit, and SQLite, featuring role-based reporting, cleaner task assignment, resolution verification, campus maps, announcements, analytics, and simulated bin monitoring.
 - **[ec2-plugin](https://github.com/apoorv2202/ec2-plugin)** — Jenkins ec2 plugin
 - **[chucknorris-plugin](https://github.com/apoorv2202/chucknorris-plugin)** — Chuck Norris plugin for Jenkins
 - **[apoorv2202](https://github.com/apoorv2202/apoorv2202)** — CSE @ RVCE | Java & DSA | Open Source Contributor | Building real-world projects 🚀
 - **[freshnessguard-ai](https://github.com/apoorv2202/freshnessguard-ai)** — Evidence-backed freshness verification for AI answers, powered by Bifrost and Tavily.
-- **[ghost-data-still-exists](https://github.com/apoorv2202/ghost-data-still-exists)** — Evidence-driven deletion audit agent built for HackerRank Orchestrate 2026
 <!-- REPOSITORIES:END -->
 
 <!-- ACTIVITY:START -->
 ### Recent GitHub Activity
 
+- ✨ Created a branch in `apoorv2202/Campus-WasteWise`
 - ✨ Created a branch in `onayza2202/PetCare`
 - 🔀 Merged a pull request in `jenkinsci/ec2-plugin`
 <!-- ACTIVITY:END -->
 
 <!-- PROFILE-UPDATED:START -->
-*Last automatically updated: December 29, 2026 · 10:33 AM IST*
+*Last automatically updated: December 30, 2026 · 09:23 AM IST*
 <!-- PROFILE-UPDATED:END -->
 
 ---
